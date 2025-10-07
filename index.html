@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mehran's Cuisine</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Parisienne&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="fastfood2.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="nav-logo">
+            <img src="Logo.png" alt= "Restaurant Logo">
+        </a>
+        
+        <ul class="nav-menu">
+            <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="#menu" class="nav-link">Menu</a></li>
+            <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+            <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+</header>
+
+
+<main>
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Mehran's Cuisine</h1>
+            <p>Served With Passion</p>
+        </div>
+    </section>
+    
+
+
+<section id="menu" class="container">
+    <h2>Menu 𓌉◯𓇋</h2>
+
+    <div class="menu-table">
+
+        <div class="menu-item">
+            <span class="item-name">Fettuccine Pasta</span>
+            <span class="dots"></span>
+            <span class="item-price">$18.00</span>
+        </div>
+        
+        <div class="menu-item">
+            <span class="item-name">Alfredo Chicken With Rice</span>
+            <span class="dots"></span>
+            <span class="item-price">$14.00</span>
+        </div>
+        
+        <div class="menu-item">
+            <span class="item-name">Classic Cheeseburger</span>
+            <span class="dots"></span>
+            <span class="item-price">$9.00</span>
+        </div>
+        
+        <div class="menu-item">
+            <span class="item-name">Gourmet Steak With Fries</span>
+            <span class="dots"></span>
+            <span class="item-price">$16.50</span>
+        </div>
+        
+        <div class="menu-item">
+            <span class="item-name">House Special Caesar Salad</span>
+            <span class="dots"></span>
+            <span class="item-price">$12.00</span>
+        </div>
+        
+        <div class="menu-item">
+            <span class="item-name">Chicken Tenders</span>
+            <span class="dots"></span>
+            <span class="item-price">$14.00</span>
+        </div>
+        
+        <div class="menu-item">
+            <span class="item-name">Chocolate Lava Cake</span>
+            <span class="dots"></span>
+            <span class="item-price">$15.50</span>
+        </div>
+
+        <div class="menu-item">
+            <span class="item-name">Mehran's Mango Milkshake</span>
+            <span class="dots"></span>
+            <span class="item-price">$6.00</span>
+        </div>
+    </div>
+</section>
+
+
+<section id="gallery" class="container">
+    <h2>Gallery</h2>
+    <div class="slider">
+
+        <div class="slide">
+            <img src="gallery1.jpg" alt="A delicious dish from our restaurant">
+            <div class="caption">A delicious dish from our restaurant</div>
+        </div>
+        <div class="slide">
+            <img src="gallery2.jpeg" alt="The gourmet Cheeseburger">
+            <div class="caption">The gourmet Cheeseburger</div>
+        </div>
+        <div class="slide">
+            <img src="gallery3.jpeg" alt="Steak with fries is a Classic">
+            <div class="caption">Steak with fries is a Classic</div>
+        </div>
+        <div class="slide">
+            <img src="gallery4.jpg" alt="Can't go wrong with a Salad">
+            <div class="caption">Can't go wrong with a Salad</div>
+        </div>
+        <div class="slide">
+            <img src="gallery5.jpeg" alt="A freshly prepared dessert">
+            <div class="caption">A freshly prepared dessert</div>
+        </div>
+        <div class="slide">
+            <img src="gallery6.jpeg" alt="Mehran's Signature Mango Madness!">
+            <div class="caption">Mehran's Signature Mango Madness!</div>
+        </div>
+
+      
+        <button class="prev" onclick="moveSlide(-1)">❮</button>
+        <button class="next" onclick="moveSlide(1)">❯</button>
+    </div>
+</section>
+
+
+
+
+<section id="about" class="container">
+    <h2>About Us</h2>
+    <div class="about-content">
+        <div class="about-text">
+            <p>Mehran's cuisine was founded in 2025 by the Azad family who had a passion for serving customers and delivering quality cuisine. With the striking new establishment, they've quickly grown a loyal group of customers. They continue to innovate and deliver premium cuisine.</p>
+            <p>From our humble beginnings, we've always believed that great food brings people together. Every dish prepared in our kitchen is a testament to our commitment to fresh ingredients, authentic flavors, and a touch of culinary artistry. We invite you to join our growing family of patrons and taste the difference that passion makes.</p>
+        </div>
+        <div class="about-image">
+            <img src="about-us.jpg" alt="The Azad family proudly standing in front of their restaurant, Mehran's Cuisine.">
+        </div>
+    </div>
+</section>
+
+
+<section id="contact" class="container">
+    <h2>Get In Touch</h2>
+    <div class="contact-content">
+        <div class="contact-form">
+            <form>
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+        <div class="contact-map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.285888200889!2d-73.98784838459374!3d40.75807497932686!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6452223%3A0xda88ff084535312!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1678886400000!5m2!1sen!2sus" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+</section>
+
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-media">
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/Mehranscuisine" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/Mehranscuisine" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.twitter.com/Mehranscuisine" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+                <p class="social-handle">@mehranscuisine</p>
+            </div>
+            <div class="business-hours">
+                <p><strong>Hours:</strong> Mon - Sun: 9am - 5pm</p>
+            </div>
+        </div>
+        <p class="copyright">© 2025 Mehran's Cuisine. All Rights Reserved.</p>
+    </footer>
+
+<script src="fastfood.js"></script>
+
+</body>
+
+
+</html>
+
+
+
